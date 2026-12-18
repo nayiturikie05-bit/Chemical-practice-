@@ -1,0 +1,6 @@
+{
+  "name": "CHEMICAL PRACTICE PRO",
+  "description": "Global chemical education, laboratory training, chemical product database, GHS safety center, and AI chemistry assistant platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
